@@ -1,0 +1,57 @@
+/* Reset default margins and paddings */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+}
+
+/* Center everything */
+.container {
+  height: 100vh;
+  width: 100vw;
+  background-color: antiquewhite;
+  display: flex;
+  flex-direction: column; /* Stack h1 and game board */
+  justify-content: center;
+  align-items: center;
+}
+
+/* Title */
+h1 {
+  font-size: 50px;
+  margin-bottom: 20px;
+  color: darkblue;
+  text-align: center;
+}
+
+/* Game board */
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(3, 100px); /* 3 columns */
+  grid-template-rows: repeat(3, 100px);    /* 3 rows */
+  gap: 5px; /* spacing between buttons */
+}
+
+/* Each cell */
+button {
+  height: 100px;
+  width: 100px;
+  font-size: 32px;
+  background-color: white;
+  border: 2px solid darkblue;
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.1s;
+}
+/* Hover effect */
+button:hover {
+  background-color: #f0f8ff;
+}
+
+/* Click effect */
+button:active {
+  transform: scale(0.95);
+}
